@@ -2,9 +2,11 @@
 
 A private production dashboard and repeatable episode-making workspace for the historically researched, character-led Roman storytelling series.
 
+**New conversation? Read [START_HERE.md](START_HERE.md) first**, followed by [PROJECT_STATUS.md](PROJECT_STATUS.md) and the linked governing guides. The 2026-12-03 local audit added these documents; older dated source-status notes below are retained for provenance. Local-only work by default: no publishing, deployment or Git push without explicit permission.
+
 ## What the site does
 
-**Dashboard (`index.html`):** Shows writing progress, current episode, what is complete or waiting, and the next recommended action. Episode 1 (Domitian) was written in four sections, Episode 2 (Nerva) has three imported draft sections with a fourth still to write, and Episode 3 (Trajan) is the next working proposal.
+**Dashboard (`index.html`):** Shows writing progress, current episode, what is complete or waiting, and the next recommended action. Episode 1 (Domitian) was written in four sections, Episode 2 (Nerva) has three imported draft sections with a fourth still to write, and Episode 3 (Trajan) is the next working proposal, followed by seven additional proposals through Episode 10; the complete catalogue is in `data/episodes.json`.
 
 **Episode dossiers (`episode.html?id=01`, `?id=02`, `?id=03`):** Clickable episode catalogue, story and timeline notes, source status, transcript viewer, links to verified script source documents and a space for actual published YouTube links.
 
@@ -31,12 +33,15 @@ These use the actual supplied artwork; the originals are not rewritten or replac
 ## Files and data
 
 - `index.html`, `episode.html`, `prompts.html`: Static web pages.
-- `assets/site.css`, `assets/site.js`, `assets/studio.js`: Styles, episode catalogue and production wizard.
+- `assets/pantheon.css`, `assets/pantheon-header.css`, `assets/pantheon.js`: Active styles, episode catalogue and production wizard referenced by the three HTML entry pages. `assets/site.css`, `assets/site.js`, `assets/studio.js` also exist but are not referenced by those pages.
 - `data/episodes.json`: Episode statuses, section labels, transcript file paths, sources and verified YouTube links.
 - `data/templates.json`: The nine reusable, fill-in-the-blanks production templates.
 - `data/prompts.json`: **Historical archive** of original one-off image prompts, user instructions and source notes retained for provenance only; *not* used as the main wizard interface.
 - `scripts/`: ElevenLabs narration drafts as plain text.
 - `research/`: Separate image-scene research notes.
+- `docs/`: Four governing project documents, visual art and animation guide, and local operational workflow.
+- `PROJECT_STATUS.md`: Living handover, actual file availability, missing material and next actions.
+- `START_HERE.md`: Required reading order and reusable new-conversation prompt.
 
 ## Running
 
@@ -46,4 +51,4 @@ The GitHub repository is private. Files being committed does not automatically c
 
 ## Editorial guardrails
 
-Use the four governing project documents. Narration follows people experiencing history, not encyclopedic chapters. Historical evidence must not be compromised for drama. Keep approved spoken text, research, visual instructions and publication assets separate, and label uncertainties and reconstructions.
+Use the four governing project documents in `docs/`, plus the visual guide. See [START_HERE.md](START_HERE.md) for links. Narration follows people experiencing history, not encyclopedic chapters. Historical evidence must not be compromised for drama. Keep approved spoken text, research, visual instructions and publication assets separate, and label uncertainties and reconstructions.
