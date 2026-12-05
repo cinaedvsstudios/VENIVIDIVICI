@@ -14,7 +14,8 @@ This file is the entry point for every new AI conversation or production session
 5. [Production workflow and quality control](docs/04_Production_Workflow_and_Quality_Control.md).
 6. [Visual art style and animation](docs/05_Visual_Art_Style_and_Animation.md).
 7. [Local production operations](docs/06_Local_Production_Operations.md).
-8. [Repository and dashboard guide](README.md), then the relevant script, research, episode data and prompt templates.
+8. [Automated episode production plan](docs/07_Automated_Episode_Production_Plan.md) — planned VVV/MotoriClip/Organon Local workflow; read before automated editing.
+9. [Repository and dashboard guide](README.md), then the relevant script, research, episode data and prompt templates.
 
 The four numbered core documents are authoritative for editorial decisions. The visual companion preserves the established Episode 1 visual direction. The most recent explicit creator direction takes precedence where historically sound. The operational notes and status are living records, not substitutes for historical evidence.
 

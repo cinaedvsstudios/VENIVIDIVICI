@@ -53,3 +53,5 @@ All eight are proposals with no narration sections in the local catalogue. Title
 ## Session log
 
 2026-12-03: local documentation audit; added the five source guides, start instructions, operational workflow and status record. No media generated, script content revised, or episode completion changed. No remote action or publication.
+
+2026-12-04: Added docs/07_Automated_Episode_Production_Plan.md, linked from START_HERE.md and local production operations. Creator selected VVV automation as the next major new project after current media reviews. Planned free local script/narration alignment, sequential image mapping, five non-repeating randomized editable camera presets, permanent disk save/reopen, native resumable 60–90 minute rendering and existing Organon Local MCP extension. Companion MotoriClip and Organon Local master instructions updated locally. No episode media, narration, dashboard completion, code, tests or publication changed. Next automation action: confirm actual episode asset folder and fifth preset, prepare disposable five-image/narration fixture; coordinate MotoriClip #79/#83 and #88–95 before full-length production.

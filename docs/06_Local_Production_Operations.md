@@ -53,3 +53,6 @@ Once the creator approves the edit, prepare title, synopsis, description, source
 - Maintain source and visual records. Do not lose creator corrections in chat history.
 - Record anything unfinished or external/unverified. Never infer completion from a generated prompt or a placeholder.
 - Leave unchanged assets and approved originals alone. Report any changes to status, scripts or metadata; no automatic publishing.
+
+## Workflow F — Automated episode editing (planned 2026-12-04)
+Read [07_Automated_Episode_Production_Plan.md](07_Automated_Episode_Production_Plan.md) for the agreed development and acceptance checklist. Use the existing Organon Local connector and MotoriClip production mode once verified. Supply actual approved script, narration and sequential images; generate an editable draft with alignment flags and five non-repeating randomized camera presets, review and save edits before native local rendering. No CapCut dependency, no paid editing API or generation credits, no silent overwrite, no automated publication. The workflow is not yet implemented; current manual production rules remain in force.
